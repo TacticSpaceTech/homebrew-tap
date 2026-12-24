@@ -1,28 +1,28 @@
 class Tacticremote < Formula
   desc "Control AI coding agents from your iPhone or iPad"
   homepage "https://tacticremote.com"
-  version "1.18.0"
+  version "1.18.1"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://registry.npmjs.org/@tacticremote/server-darwin-arm64/-/server-darwin-arm64-1.18.0.tgz"
-      sha256 "d1a0b690e94b97c7d19768c92a6338a71434294bd1fa8d81ae2634c6c9e5c040"
+      url "https://registry.npmjs.org/@tacticremote/server-darwin-arm64/-/server-darwin-arm64-1.18.1.tgz"
+      sha256 "abd619a0b582b176e72601ec818a76639b2b88630365c6be753a79e79d82e575"
     end
     on_intel do
-      url "https://registry.npmjs.org/@tacticremote/server-darwin-x64/-/server-darwin-x64-1.18.0.tgz"
-      sha256 "1bf9eef8d8bb915a2828cfb08fe032c22ed33a5d764a155f192951f6598a1149"
+      url "https://registry.npmjs.org/@tacticremote/server-darwin-x64/-/server-darwin-x64-1.18.1.tgz"
+      sha256 "bd26650a8869281cf88f3b683973a6fcdc36bd1800b83a387b16d1edb82ab836"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://registry.npmjs.org/@tacticremote/server-linux-arm64/-/server-linux-arm64-1.18.0.tgz"
-      sha256 "4f00db6e38308101d4fd5a8ad43bbbf38554620ba87a02874af24389f69757f0"
+      url "https://registry.npmjs.org/@tacticremote/server-linux-arm64/-/server-linux-arm64-1.18.1.tgz"
+      sha256 "f822024d6494abeed9732ba41e52e3b7f34dd9888d93eaf0375449d81cd3faf4"
     end
     on_intel do
-      url "https://registry.npmjs.org/@tacticremote/server-linux-x64/-/server-linux-x64-1.18.0.tgz"
-      sha256 "d2125e2f7c8aacec45e71fddc743f855b42be85ddc216d2d1a8ed04e0d21d7ea"
+      url "https://registry.npmjs.org/@tacticremote/server-linux-x64/-/server-linux-x64-1.18.1.tgz"
+      sha256 "3b45e1bb66243f4d8bb9d42788da507b97ca86d8f9bd69e227cf3d2942c1e940"
     end
   end
 
